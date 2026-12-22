@@ -1,0 +1,54 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# Python backend
+server/.venv/
+server/**/__pycache__/
+server/*.egg-info/
+
+# typescript
+*.tsbuildinfo
+
+app-example
+
+# research
+__pycache__/
+.pytest_cache/
+
+# kaggle download is large and stays local
+research/sudoku-3m.csv
+research/*.zip
+
+# deliverables, study notes and video backups stay local
+report/
