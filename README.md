@@ -32,19 +32,19 @@ Lemma runs as an iOS app. These recordings show a duel without an iPhone. Each c
 
 ### A fair move
 
-[docs/videos/01-fair-move.mp4](docs/videos/01-fair-move.mp4)
+https://github.com/user-attachments/assets/0995f6df-bbe6-4f0c-b897-5677340b7c53
 
 The AI places a 4 and explains it. You pass, and the ruling reads "Fair move" with the proof: every step checks out.
 
 ### Catching a bluff
 
-[docs/videos/02-bluff-caught.mp4](docs/videos/02-bluff-caught.mp4)
+https://github.com/user-attachments/assets/ce3037ea-8840-4652-b722-b61c68eaa932
 
 The AI claims a 3 with a reason that breaks. You challenge and score 2. The ruling names the failed step and the rival cell, and the right digit stays on the board.
 
 ### Missing a bluff
 
-[docs/videos/03-bluff-missed.mp4](docs/videos/03-bluff-missed.mp4)
+https://github.com/user-attachments/assets/8b7899d2-1890-4dba-8e20-4b1e7640774a
 
 The AI claims a 2 with a broken reason. You pass, so the AI scores 1, and the ruling shows the bluff you let through.
 
